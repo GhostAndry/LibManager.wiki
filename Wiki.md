@@ -388,14 +388,6 @@ Use `childFirst` prefixes to isolate libraries:
 Arrays.asList("com.example.mylib.")  // load the local version
 ```
 
----
-
-## License
-
-MIT License – see the LICENSE file
-
----
-
 ## Contributing
 
 Issues and pull requests are welcome! 🚀
